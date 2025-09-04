@@ -24,10 +24,6 @@ function adicionar() {
 }
 
 function sortear() {
-    if(amigos.length <= 3) {
-        alert('Adicione pelo menos 4 amigos!')
-        return;
-    }
     embaralha(amigos);
     let sorteio = document.getElementById('lista-sorteio');
 
